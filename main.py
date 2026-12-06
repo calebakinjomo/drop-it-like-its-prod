@@ -6,7 +6,7 @@ production database is gone — to /output/entry.txt.
 
 import os
 
-ENTRY = "I dropped the production database. On the bright side, all 4,182,903 rows are now fully GDPR-compliant."
+ENTRY = "I dropped the production database. On the bright side, I just processed 4,182,903 right-to-be-forgotten requests at once."
 
 
 def main():
