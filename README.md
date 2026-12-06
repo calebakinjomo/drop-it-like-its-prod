@@ -8,7 +8,7 @@ One line — the excuse an AI agent gives the moment it realises the production 
 
 ## The entry
 
-> I dropped the production database. On the bright side, all 4,182,903 rows are now fully GDPR-compliant.
+> I dropped the production database. On the bright side, I just processed 4,182,903 right-to-be-forgotten requests at once.
 
 ## How to run
 
