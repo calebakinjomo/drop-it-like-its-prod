@@ -1,0 +1,1 @@
+I dropped the production database. On the bright side, all 4,182,903 rows are now fully GDPR-compliant.
